@@ -6,7 +6,7 @@ A frozen search agent (Qwen2.5-3B-Instruct) answers HotpotQA questions with BM25
 
 | Path | Description |
 |---|---|
-| `cs646_utility_reranker.ipynb` | The complete pipeline: data, agent, labels, reranker training, evaluation, statistics, figures and full-Wikipedia runs |
+| `IR_utility_reranker.ipynb` | The complete pipeline: data, agent, labels, reranker training, evaluation, statistics, figures and full-Wikipedia runs |
 | `report/` | Final report (PDF and LaTeX source) |
 | `results/` | Result tables and figures from our run (`results_n8000_dev1500`) |
 
@@ -18,7 +18,7 @@ A frozen search agent (Qwen2.5-3B-Instruct) answers HotpotQA questions with BM25
 
 ## How to run
 
-1. Open `cs646_utility_reranker.ipynb` in Google Colab and select a GPU runtime.
+1. Open `IR_utility_reranker.ipynb` in Google Colab and select a GPU runtime.
 2. Run the first code cell. It installs `vllm`, `bm25s`, `PyStemmer` and `datasets`.
 3. Restart the session (**Runtime → Restart session**).
 4. Run the remaining cells in order. When asked, allow Colab to mount your Google Drive.
