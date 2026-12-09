@@ -1,7 +1,5 @@
 # Supervised Learning to Improve Retrieval Methods
 
-CS 646 (UMass Amherst, Fall 2026) final project by Neha Kotturu, Shriya Gautam, Yash Sant and Aviral Gupta.
-
 A frozen search agent (Qwen2.5-3B-Instruct) answers HotpotQA questions with BM25 search. At every search step, a small cross-encoder reranker picks the 3 documents (out of 20 BM25 candidates) that the agent reads. We keep the agent fixed and train only the reranker, comparing different training labels (relevance, standalone utility, marginal utility) and inputs (search query only vs. the agent's state).
 
 ## Repository contents
