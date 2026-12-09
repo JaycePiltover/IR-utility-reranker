@@ -1,0 +1,7 @@
+,value
+P(not useful_mg | gold),0.481
+P(gold already in S_t | gold candidate),0.277
+P(useful_mg | non-gold),0.34
+share of useful_mg docs that are non-gold,0.828
+steps where argmax U_mg is not gold (among steps with a gold candidate),0.47
+"Spearman(U_sa, U_mg) over pairs",0.593

@@ -1,0 +1,13 @@
+A,B,type,n,dF1,ci_low,ci_high,p_boot
+R9d_R3+R4v2_w50,R3_rel_state,bridge,1208,-0.0181,-0.0388,0.0031,0.9547
+R9d_R3+R4v2_w50,R3_rel_state,comparison,292,-0.008,-0.047,0.0304,0.6594
+R8d_answer,R0_bm25,bridge,1208,0.015,-0.0049,0.0352,0.0704
+R8d_answer,R0_bm25,comparison,292,0.0306,-0.0189,0.0802,0.1189
+R8d_answer,R3_rel_state,bridge,1208,-0.0083,-0.0219,0.0049,0.887
+R8d_answer,R3_rel_state,comparison,292,-0.0025,-0.0411,0.0353,0.5449
+R6v2_mg_state,R3_rel_state,bridge,1208,-0.0259,-0.0421,-0.0098,0.9985
+R6v2_mg_state,R3_rel_state,comparison,292,-0.0323,-0.073,0.0083,0.9401
+R7_hybrid_state,R3_rel_state,bridge,1208,0.0043,-0.0106,0.0188,0.2825
+R7_hybrid_state,R3_rel_state,comparison,292,-0.0137,-0.051,0.0221,0.7689
+R3_rel_state,R0_bm25,bridge,1208,0.0232,0.0046,0.0429,0.0087
+R3_rel_state,R0_bm25,comparison,292,0.0331,-0.016,0.0819,0.0961

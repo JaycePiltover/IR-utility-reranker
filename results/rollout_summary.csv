@@ -1,0 +1,6 @@
+,AUC for gain > 0,Spearman with gain (all pairs),mean within-step Spearman
+relevance (gold),0.5332,0.0561,0.1422
+U_sa,0.5606,0.0897,0.1301
+U_mg (v1),0.5296,0.1181,0.1355
+U_mg (v2),0.5338,0.1207,0.1261
+BM25 rank,0.5241,0.0304,0.0582

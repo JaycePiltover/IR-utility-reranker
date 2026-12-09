@@ -1,0 +1,7 @@
+,value
+"yes/no (step, doc) pairs",11550.0
+"P(useful | unread gold), v1",0.437
+"P(useful | unread gold), v2",0.555
+"P(useful | non-gold), v1",0.428
+"P(useful | non-gold), v2",0.467
+"Spearman(v1, v2) on yes/no pairs",0.628

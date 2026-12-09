@@ -1,0 +1,29 @@
+,comparison,A,B,metric,better_if,delta,ci_low,ci_high,p_one_sided
+0,overall: selected system (R8d) vs no reranker,R8d_answer,R0_bm25,f1,higher,0.018,-0.0011,0.0369,0.0324
+1,overall: selected system (R8d) vs no reranker,R8d_answer,R0_bm25,n_search,lower,-0.1373,-0.1913,-0.0833,0.0
+2,selected system (R8d) vs off-the-shelf cross-encoder,R8d_answer,R1_msmarco_ce,f1,higher,0.0044,-0.0117,0.0199,0.2989
+3,selected system (R8d) vs off-the-shelf cross-encoder,R8d_answer,R1_msmarco_ce,n_search,lower,-0.0433,-0.0913,0.0033,0.0346
+4,selected system (R8d) vs relevance labels (state input),R8d_answer,R3_rel_state,f1,higher,-0.0071,-0.0203,0.0057,0.8555
+5,selected system (R8d) vs relevance labels (state input),R8d_answer,R3_rel_state,n_search,lower,-0.018,-0.0553,0.0193,0.1801
+6,"RQ1 labels, v2 (state input)",R6v2_mg_state,R3_rel_state,f1,higher,-0.0271,-0.0423,-0.0121,0.9996
+7,"RQ1 labels, v2 (state input)",R6v2_mg_state,R3_rel_state,n_search,lower,0.0607,0.0147,0.1067,0.9961
+8,"RQ1 labels, v2 (query input)",R5v2_mg_query,R2_rel_query,f1,higher,-0.0012,-0.0159,0.013,0.569
+9,"RQ1 labels, v2 (query input)",R5v2_mg_query,R2_rel_query,n_search,lower,0.04,-0.0033,0.084,0.9672
+10,RQ2 state (v2 utility labels),R6v2_mg_state,R5v2_mg_query,f1,higher,-0.0125,-0.0284,0.0032,0.9402
+11,RQ2 state (v2 utility labels),R6v2_mg_state,R5v2_mg_query,n_search,lower,0.006,-0.0427,0.054,0.6049
+12,RQ2 state (relevance labels),R3_rel_state,R2_rel_query,f1,higher,0.0134,-0.0022,0.0285,0.0464
+13,RQ2 state (relevance labels),R3_rel_state,R2_rel_query,n_search,lower,-0.0147,-0.0587,0.03,0.2604
+14,"RQ3 marginal vs standalone, v2",R6v2_mg_state,R4v2_sa_state,f1,higher,-0.0214,-0.0359,-0.007,0.9982
+15,"RQ3 marginal vs standalone, v2",R6v2_mg_state,R4v2_sa_state,n_search,lower,0.0293,-0.0113,0.07,0.9244
+16,hybrid vs relevance (state input),R7_hybrid_state,R3_rel_state,f1,higher,0.0008,-0.0132,0.0146,0.4593
+17,hybrid vs relevance (state input),R7_hybrid_state,R3_rel_state,n_search,lower,0.0027,-0.0387,0.044,0.5571
+18,hybrid vs marginal utility v2 (state input),R7_hybrid_state,R6v2_mg_state,f1,higher,0.0279,0.0134,0.0426,0.0001
+19,hybrid vs marginal utility v2 (state input),R7_hybrid_state,R6v2_mg_state,n_search,lower,-0.058,-0.104,-0.012,0.0057
+20,hybrid vs no reranker,R7_hybrid_state,R0_bm25,f1,higher,0.0259,0.0071,0.0451,0.0034
+21,hybrid vs no reranker,R7_hybrid_state,R0_bm25,n_search,lower,-0.1167,-0.1713,-0.0613,0.0
+22,relevance (state input) vs no reranker,R3_rel_state,R0_bm25,f1,higher,0.0252,0.0067,0.0436,0.0032
+23,relevance (state input) vs no reranker,R3_rel_state,R0_bm25,n_search,lower,-0.1193,-0.1713,-0.068,0.0
+24,fusion (R9d) vs relevance (state input),R9d_R3+R4v2_w50,R3_rel_state,f1,higher,-0.0161,-0.0342,0.0022,0.9577
+25,fusion (R9d) vs relevance (state input),R9d_R3+R4v2_w50,R3_rel_state,n_search,lower,-0.132,-0.1873,-0.0767,0.0
+26,fusion (R9d) vs no reranker,R9d_R3+R4v2_w50,R0_bm25,f1,higher,0.009,-0.0116,0.0296,0.2009
+27,fusion (R9d) vs no reranker,R9d_R3+R4v2_w50,R0_bm25,n_search,lower,-0.2513,-0.316,-0.1867,0.0

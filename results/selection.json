@@ -1,0 +1,13 @@
+{
+  "best": "R8d_answer",
+  "rule": "highest validation F1, ties -> fewer searches",
+  "validation_f1": {
+    "R3_rel_state": 0.4413,
+    "R7_hybrid_state": 0.4288,
+    "R8a_hyb_lam75": 0.4328,
+    "R8b_hyb_T1": 0.4266,
+    "R8c_hyb_keepread": 0.4423,
+    "R8d_answer": 0.4636,
+    "R8e_answer_hyb": 0.4295
+  }
+}

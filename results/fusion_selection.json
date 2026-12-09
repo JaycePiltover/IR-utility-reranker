@@ -1,0 +1,13 @@
+{
+  "best": "R9d_R3+R4v2_w50",
+  "rule": "highest validation F1, ties -> fewer searches",
+  "validation_f1": {
+    "R3_rel_state": 0.4413,
+    "R9a_R3+R6v2_w25": 0.438,
+    "R9b_R3+R6v2_w50": 0.4512,
+    "R9c_R3+R4v2_w25": 0.4556,
+    "R9d_R3+R4v2_w50": 0.4557,
+    "R9e_R3+R8d_w25": 0.447,
+    "R9f_R3+R8d_w50": 0.4447
+  }
+}

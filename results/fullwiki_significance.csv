@@ -1,0 +1,6 @@
+comparison,A,B,dF1,ci_low,ci_high,p_boot,p_holm
+overall: selected system (R8d) vs no reranker,R8d_answer,R0_bm25,0.0167,-0.016,0.0503,0.1704,0.6816
+selected system (R8d) vs off-the-shelf cross-encoder,R8d_answer,R1_msmarco_ce,-0.0402,-0.0742,-0.0063,0.99,1.0
+selected system (R8d) vs relevance labels (state input),R8d_answer,R3_rel_state,-0.0196,-0.0475,0.0083,0.9146,1.0
+"RQ1 labels, v2 (state input)",R6v2_mg_state,R3_rel_state,-0.0349,-0.0646,-0.0056,0.9879,1.0
+relevance (state input) vs no reranker,R3_rel_state,R0_bm25,0.0363,0.0031,0.0693,0.0158,0.079
